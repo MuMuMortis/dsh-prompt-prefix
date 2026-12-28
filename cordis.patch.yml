@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-prompt-prefix
+      name: dsh-prompt-prefix

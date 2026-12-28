@@ -1,0 +1,54 @@
+{
+  "name": "dsh-prompt-prefix",
+  "version": "2.7.0",
+  "displayVersion": "V2.7",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "description": "Attach a per-conversation directive to DSH model requests without writing it into chat bubbles. 为当前对话附加一条只发给模型、不写入聊天气泡的补充要求。",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "store.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "license": "MIT",
+  "author": "MuMuMortis",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MuMuMortis/dsh-prompt-prefix.git"
+  },
+  "homepage": "https://github.com/MuMuMortis/dsh-prompt-prefix#readme",
+  "bugs": {
+    "url": "https://github.com/MuMuMortis/dsh-prompt-prefix/issues"
+  },
+  "scripts": {
+    "test": "node --test test/store.test.mjs test/host.test.mjs test/client.test.mjs"
+  }
+}

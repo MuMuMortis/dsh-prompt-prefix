@@ -1,0 +1,8 @@
+node_modules/
+*.tgz
+*.zip
+*.log
+*.tmp
+state.json
+.DS_Store
+Thumbs.db
