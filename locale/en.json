@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Message directive",
+    "description": "Message directive lets you attach a supplemental instruction to the current conversation from beside the composer, for example \"Always answer in Chinese\" or \"Keep it brief.\" It is sent only to the model and never written into chat bubbles. Supports per-chat switching, autosave, restoring defaults, and default on/text for new and untouched chats. When default text is empty, an enabled chat uses a built-in fallback instruction. Settings and directive content stay on this device."
+  }
+}
